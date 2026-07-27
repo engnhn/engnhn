@@ -1,9 +1,15 @@
-## Hey there! 👋
+self-taught developer with a pragmatic view of software. i care about clear implementation, failure modes, and code that remains understandable after the first version ships. most of my time goes into backend systems, web and mobile interfaces, databases, deployment flows, and the operational details that decide whether a product holds up in real use.
 
-I'm Engin Han, a developer who writes code, drinks tea, breaks things (occasionally on purpose), and learns something new in the process.
+<p>
+  <img alt="node.js" src="https://img.shields.io/badge/node.js-222?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
+  <img alt="typescript" src="https://img.shields.io/badge/typescript-222?style=flat-square&logo=typescript&logoColor=3178c6">
+  <img alt="rust" src="https://img.shields.io/badge/rust-222?style=flat-square&logo=rust&logoColor=ffffff">
+  <img alt="python" src="https://img.shields.io/badge/python-222?style=flat-square&logo=python&logoColor=3776ab">
+  <img alt="java" src="https://img.shields.io/badge/java-222?style=flat-square&logo=openjdk&logoColor=f89820">
+  <img alt="flutter" src="https://img.shields.io/badge/flutter-222?style=flat-square&logo=flutter&logoColor=02569b">
+  <img alt="postgresql" src="https://img.shields.io/badge/postgresql-222?style=flat-square&logo=postgresql&logoColor=4169e1">
+  <img alt="docker" src="https://img.shields.io/badge/docker-222?style=flat-square&logo=docker&logoColor=2496ed">
+  <img alt="kubernetes" src="https://img.shields.io/badge/kubernetes-222?style=flat-square&logo=kubernetes&logoColor=326ce5">
+</p>
 
-This profile isn't a portfolio of perfection it's more like a messy desk full of half-finished ideas, experiments gone wrong (or surprisingly right), and notes to my future self. I enjoy building things that work. I enjoy breaking them to understand *why* they work. Somewhere in between, I write code, refactor it, and occasionally refactor the refactor. 
-
-> Tea fuels the code. Coffee sometimes makes a cameo. But let’s be honest, tea is the real MVP. 🍵
-
-I tend to favor boring solutions that survive production over clever ones that don’t. Most of my decisions are shaped by trade-offs, failure modes, and what happens after launch. Production has a way of teaching humility.
+[dockture](https://github.com/engnhn/dockture) is a small rust daemon for docker monitoring and self-healing. [termos](https://github.com/engnhn/termos) is a local-first ssh manager with a terminal dashboard. both are system-facing tools with a narrow scope, practical defaults, and no interest in pretending simple problems need dramatic solutions.
