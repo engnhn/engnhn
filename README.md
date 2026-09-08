@@ -1,6 +1,6 @@
 self-taught developer with a pragmatic view of software. i care about clear implementation, failure modes, and code that remains understandable after the first version ships. most of my time goes into backend systems, web and mobile interfaces, databases, deployment flows, and the operational details that decide whether a product holds up in real use.
 
-<p>
+<p align="center">
   <img alt="node.js" src="https://img.shields.io/badge/node.js-222?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
   <img alt="typescript" src="https://img.shields.io/badge/typescript-222?style=flat-square&logo=typescript&logoColor=3178c6">
   <img alt="rust" src="https://img.shields.io/badge/rust-222?style=flat-square&logo=rust&logoColor=ffffff">
@@ -12,4 +12,4 @@ self-taught developer with a pragmatic view of software. i care about clear impl
   <img alt="kubernetes" src="https://img.shields.io/badge/kubernetes-222?style=flat-square&logo=kubernetes&logoColor=326ce5">
 </p>
 
-[dockture](https://github.com/engnhn/dockture) is a small rust daemon for docker monitoring and self-healing. [termos](https://github.com/engnhn/termos) is a local-first ssh manager with a terminal dashboard. both are system-facing tools with a narrow scope, practical defaults, and no interest in pretending simple problems need dramatic solutions.
+i also spend a fair amount of time building small tools for problems i run into myself. i like software with a clear purpose, few surprises, and code i can come back to months later without having to figure out what i was thinking.
